@@ -1,2 +1,3 @@
 # TH-Assignment-DZ
-Take Home Assignment
+
+Die Lösungen für das Assignment finden Sie als Jupyter-Notebook sowie im mit beigefügten pdf.
